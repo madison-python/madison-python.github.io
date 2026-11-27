@@ -4,7 +4,11 @@ author: Josh Karpel
 ---
 body:
 
-![](/static/images/2026-11-12-Whats-New-in-Python-3-15-social-card-1536x1024.png)
+![](/static/images/2026-11-12-Whats-New-in-Python-3-15-1-4032x3024.jpg)
+![](/static/images/2026-11-12-Whats-New-in-Python-3-15-2-4032x3024.jpg)
+
+Slides from Josh's talk:
+ * [GitHub repository](https://github.com/JoshKarpel/whats-new-in-python-315)
 
 Join us for a whirlwind tour of What's New in Python 3.15, the feature-packed new version of Python that's hot off the presses! Learn about the new built-in sampling profiler, under-the-hood performance improvements, a garbage collector change that didn't happen, fancy new typing features you'll never use, how to be lazy (about your imports), and more!
 
@@ -12,9 +16,9 @@ Josh Karpel is a Principal Machine Learning Engineer at Workday where he designs
 ---
 fediverse_handle: @joshkarpel@fosstodon.org
 ---
-future: yes
+future: no
 ---
-image: https://madpy.com/static/images/2026-11-12-Whats-New-in-Python-3-15-social-card-1200x630.png
+image: https://madpy.com/static/images/2026-11-12-Whats-New-in-Python-3-15-1-1200x630.jpg
 ---
 image_height: 630
 ---
